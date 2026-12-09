@@ -1,0 +1,99 @@
+{
+  "brandName": "E-Juice Hub",
+  "whatsapp": "+92 333 2221244",
+  "reviewScore": "4.9/5",
+  "reviewCount": 183,
+  "utilityBar": [
+    "Same-day Karachi delivery",
+    "Delivery across Pakistan",
+    "COD & bank transfer"
+  ],
+  "navigation": [
+    { "label": "Sale", "handle": "sale", "accent": true },
+    { "label": "Vaporizers", "handle": "vaporizers" },
+    { "label": "Freebase", "handle": "freebase" },
+    { "label": "Nic Salt", "handle": "nic-salt" },
+    { "label": "Coils & Pods", "handle": "coils-pods" },
+    { "label": "Disposable", "handle": "disposable" },
+    { "label": "New Arrivals", "handle": "new-arrivals" }
+  ],
+  "hero": {
+    "eyebrow": "Karachi · since 2016",
+    "headline": "Pod kits, e-liquids and coils. Same-day in Karachi.",
+    "subline": "Compact & powerful hardware. Big flavour. No fakes, no guesswork.",
+    "primaryCta": "Shop hot deals",
+    "secondaryCta": "Browse all"
+  },
+  "trustStrip": [
+    "100% original",
+    "Fast delivery",
+    "COD & bank transfer",
+    "Expert help"
+  ],
+  "reviews": [
+    {
+      "id": "r1",
+      "name": "Saad K.",
+      "area": "DHA Phase 6, Karachi",
+      "quote": "Same-day delivery in under 2 hours. Scratch code verified 100% original on the manufacturer portal."
+    },
+    {
+      "id": "r2",
+      "name": "Hamza A.",
+      "area": "Clifton, Karachi",
+      "quote": "Best nic salt selection in town. No fakes, no guesswork, and staff actually knows coil ohms."
+    },
+    {
+      "id": "r3",
+      "name": "Zainab M.",
+      "area": "Gulshan-e-Iqbal, Karachi",
+      "quote": "Ordered via WhatsApp COD, arrived sealed with fresh coils. My go-to shop since 2019."
+    }
+  ],
+  "branches": [
+    {
+      "id": "b1",
+      "name": "DHA Phase 6",
+      "address": "Bukhari Commercial, Karachi",
+      "hours": "12:00 PM – 11:00 PM",
+      "mapUrl": "https://maps.google.com/?q=E-Juice+Hub+DHA+Karachi"
+    },
+    {
+      "id": "b2",
+      "name": "Clifton Block 4",
+      "address": "Near Boat Basin, Karachi",
+      "hours": "12:00 PM – 11:00 PM",
+      "mapUrl": "https://maps.google.com/?q=E-Juice+Hub+Clifton+Karachi"
+    },
+    {
+      "id": "b3",
+      "name": "Gulshan-e-Iqbal",
+      "address": "Block 13-D, Karachi",
+      "hours": "1:00 PM – 11:00 PM",
+      "mapUrl": "https://maps.google.com/?q=E-Juice+Hub+Gulshan+Karachi"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are all products 100% original?",
+      "a": "Yes. Every device and e-liquid includes a manufacturer scratch-code for authenticity verification."
+    },
+    {
+      "q": "How fast is Karachi delivery?",
+      "a": "Orders placed before 7:00 PM are delivered same-day in Karachi via rider COD."
+    },
+    {
+      "q": "Do you ship across Pakistan?",
+      "a": "Yes, 2–3 business days nationwide via insured courier with Cash on Delivery or bank transfer."
+    },
+    {
+      "q": "Which nicotine strength should I pick?",
+      "a": "Pod kits pair best with 20mg–35mg nic salts. Sub-ohm vape kits pair best with 3mg or 6mg freebase."
+    },
+    {
+      "q": "Can I verify coils before opening?",
+      "a": "All coil packs arrive factory-sealed with intact security stickers."
+    }
+  ],
+  "compliance": "Nicotine is addictive. For adults 18+ only."
+}

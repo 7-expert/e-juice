@@ -1,0 +1,26 @@
+{
+  "sections": {
+    "hero": { "type": "hero", "settings": {} },
+    "trust": { "type": "trust-strip", "settings": {} },
+    "categories": { "type": "category-grid", "settings": {} },
+    "hot_deals": { "type": "hot-deals", "settings": {} },
+    "kit_comparison": { "type": "kit-comparison", "settings": {} },
+    "shop_by_price": { "type": "shop-by-price", "settings": {} },
+    "reviews": { "type": "reviews", "settings": {} },
+    "fit_finder": { "type": "fit-finder", "settings": {} },
+    "branches": { "type": "branches", "settings": {} },
+    "faq": { "type": "faq-newsletter", "settings": {} }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "categories",
+    "hot_deals",
+    "kit_comparison",
+    "shop_by_price",
+    "reviews",
+    "fit_finder",
+    "branches",
+    "faq"
+  ]
+}

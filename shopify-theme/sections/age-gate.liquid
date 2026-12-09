@@ -1,0 +1,20 @@
+<div id="ejh-age-gate" hidden role="dialog" aria-modal="true" aria-labelledby="ejh-age-title" style="position:fixed;inset:0;z-index:80;background:rgba(15,15,16,0.45);display:flex;align-items:center;justify-content:center;padding:24px;">
+  <div style="width:100%;max-width:440px;background:var(--paper);border:1px solid var(--hairline);border-radius:var(--radius-card);padding:32px;">
+    <p style="margin:0 0 10px;font-size:11px;text-transform:uppercase;letter-spacing:0.14em;color:var(--muted);">E-Juice Hub · Karachi</p>
+    <h2 id="ejh-age-title" class="ejh-heading" style="font-size:36px;margin-bottom:12px;">Are you 18 or older?</h2>
+    <p style="margin:0 0 24px;font-size:15px;color:var(--muted);">
+      Nicotine is an addictive chemical. You must be of legal age (18+) to enter this store.
+    </p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;">
+      <button id="ejh-age-yes" type="button" class="ejh-btn ejh-btn-red" style="flex:1;">Yes, I am 18+</button>
+      <a href="https://www.google.com" class="ejh-btn ejh-btn-outline" style="flex:1;">No, exit</a>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Age Gate",
+  "settings": []
+}
+{% endschema %}

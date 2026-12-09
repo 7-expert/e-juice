@@ -1,0 +1,33 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "E-Juice Hub Studio",
+    "theme_version": "1.0.0",
+    "theme_author": "E-Juice Hub",
+    "theme_documentation_url": "https://e-juicehub.com",
+    "theme_support_url": "https://e-juicehub.com"
+  },
+  {
+    "name": "Brand & Contact",
+    "settings": [
+      {
+        "type": "text",
+        "id": "whatsapp_number",
+        "label": "WhatsApp Number",
+        "default": "+92 333 2221244"
+      },
+      {
+        "type": "text",
+        "id": "review_score",
+        "label": "Google Review Score",
+        "default": "4.9/5"
+      },
+      {
+        "type": "text",
+        "id": "review_count",
+        "label": "Google Review Count",
+        "default": "183"
+      }
+    ]
+  }
+]

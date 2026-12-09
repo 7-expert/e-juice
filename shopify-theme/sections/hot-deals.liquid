@@ -1,0 +1,27 @@
+<section style="padding:64px 0;border-bottom:1px solid var(--hairline);">
+  <div class="ejh-container">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:28px;gap:16px;">
+      <h2 class="ejh-heading ejh-reveal" style="font-size:clamp(32px,3.5vw,48px);">Hot Deals</h2>
+      <a href="/collections/sale" style="font-size:14px;font-weight:600;color:var(--red);text-decoration:underline;">View all deals</a>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;">
+      {%- assign deal_collection = collections[section.settings.collection] | default: collections.all -%}
+      {%- for product in deal_collection.products limit: 4 -%}
+        {% render 'product-card', product: product %}
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hot Deals",
+  "settings": [
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Deals Collection"
+    }
+  ]
+}
+{% endschema %}

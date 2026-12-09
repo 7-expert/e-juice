@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ page_title }} — E-Juice Hub</title>
+  <meta name="description" content="{{ page_description | escape }}">
+  {{ content_for_header }}
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=DM+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=DM+Sans:wght@400;500;600&display=swap">
+  {{ 'theme.css' | asset_url | stylesheet_tag }}
+</head>
+<body class="ejh-body">
+  {% section 'age-gate' %}
+  {% section 'header' %}
+
+  <main id="MainContent" role="main">
+    {{ content_for_layout }}
+  </main>
+
+  {% section 'footer' %}
+
+  <div id="ejh-toast" class="ejh-toast" role="status" aria-live="polite" hidden>
+    <span id="ejh-toast-text"></span>
+    <a href="{{ routes.cart_url }}" class="ejh-toast-link">View cart</a>
+  </div>
+
+  <script src="{{ 'theme.js' | asset_url }}" defer></script>
+</body>
+</html>

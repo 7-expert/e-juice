@@ -1,0 +1,18 @@
+<section style="border-bottom:1px solid var(--hairline);background:var(--paper);">
+  <div class="ejh-container" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));">
+    {%- assign items = "100% original,Fast delivery,COD & bank transfer,Expert help" | split: "," -%}
+    {%- for item in items -%}
+      <div style="padding:24px 16px;border-right:1px solid var(--hairline);display:flex;flex-direction:column;gap:8px;align-items:flex-start;">
+        {% render 'icon', name: 'shield' %}
+        <span style="font-size:14px;font-weight:600;color:var(--text);">{{ item }}</span>
+      </div>
+    {%- endfor -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Trust Strip",
+  "settings": []
+}
+{% endschema %}

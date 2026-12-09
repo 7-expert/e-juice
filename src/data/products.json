@@ -1,0 +1,2926 @@
+[
+  {
+    "id": "gid://shopify/Product/1000",
+    "handle": "oxva-xlim-pro-4-pod-kit-1",
+    "title": "OXVA Xlim Pro 4 Pod Kit",
+    "vendor": "OXVA",
+    "tags": [
+      "vaporizers",
+      "sale",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-0-1",
+        "title": "Standard",
+        "price": 1500,
+        "compareAtPrice": 1920,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-0-2",
+        "title": "0.6 Ohm",
+        "price": 1500,
+        "compareAtPrice": 1920,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-oxva-xlim.webp",
+      "/assets/prod-alfakher.jpg"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "5�30W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1001",
+    "handle": "uwell-caliburn-g5-pro-2",
+    "title": "Uwell Caliburn G5 Pro",
+    "vendor": "Uwell",
+    "tags": [
+      "freebase",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-1-1",
+        "title": "3mg",
+        "price": 1950,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-1-2",
+        "title": "6mg",
+        "price": 1950,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-alfakher.jpg",
+      "/assets/prod-elfbar.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "60ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1002",
+    "handle": "vaporesso-xros-4-mini-3",
+    "title": "Vaporesso XROS 4 Mini",
+    "vendor": "Vaporesso",
+    "tags": [
+      "nic-salt",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-2-1",
+        "title": "20mg",
+        "price": 2400,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "20mg"
+        ]
+      },
+      {
+        "id": "var-2-2",
+        "title": "35mg",
+        "price": 2400,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "35mg"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-elfbar.webp",
+      "/assets/prod-201575.jpg"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "30ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1003",
+    "handle": "voopoo-argus-g2-4",
+    "title": "Voopoo Argus G2",
+    "vendor": "Voopoo",
+    "tags": [
+      "coils-pods",
+      "sale",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-3-1",
+        "title": "Standard",
+        "price": 2850,
+        "compareAtPrice": 3648,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-3-2",
+        "title": "0.6 Ohm",
+        "price": 2850,
+        "compareAtPrice": 3648,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-201575.jpg",
+      "/assets/prod-200412.webp"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1004",
+    "handle": "al-fakher-crown-bar-60k-5",
+    "title": "Al Fakher Crown Bar 60K",
+    "vendor": "SMOK",
+    "tags": [
+      "disposable",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-4-1",
+        "title": "Standard",
+        "price": 3300,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-4-2",
+        "title": "0.6 Ohm",
+        "price": 3300,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-200412.webp",
+      "/assets/prod-passion.png"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1005",
+    "handle": "elf-bar-moonnight-40k-6",
+    "title": "Elf Bar Moonnight 40K",
+    "vendor": "Tokyo",
+    "tags": [
+      "new-arrivals",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-5-1",
+        "title": "Standard",
+        "price": 3750,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-5-2",
+        "title": "0.6 Ohm",
+        "price": 3750,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-passion.png",
+      "/assets/prod-oxva-xlim.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1006",
+    "handle": "tokyo-super-cool-mango-7",
+    "title": "Tokyo Super Cool Mango",
+    "vendor": "VGOD",
+    "tags": [
+      "vaporizers",
+      "sale",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-6-1",
+        "title": "Standard",
+        "price": 4200,
+        "compareAtPrice": 5376,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-6-2",
+        "title": "0.6 Ohm",
+        "price": 4200,
+        "compareAtPrice": 5376,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-oxva-xlim.webp",
+      "/assets/prod-alfakher.jpg"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "5�30W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1007",
+    "handle": "vgod-cubano-silver-8",
+    "title": "VGOD Cubano Silver",
+    "vendor": "Al Fakher",
+    "tags": [
+      "freebase",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-7-1",
+        "title": "3mg",
+        "price": 4650,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-7-2",
+        "title": "6mg",
+        "price": 4650,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-alfakher.jpg",
+      "/assets/prod-elfbar.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "60ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1008",
+    "handle": "smok-nord-5-pod-kit-9",
+    "title": "SMOK Nord 5 Pod Kit",
+    "vendor": "Elf Bar",
+    "tags": [
+      "nic-salt",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-8-1",
+        "title": "20mg",
+        "price": 5100,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "20mg"
+        ]
+      },
+      {
+        "id": "var-8-2",
+        "title": "35mg",
+        "price": 5100,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "35mg"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-elfbar.webp",
+      "/assets/prod-201575.jpg"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "30ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1009",
+    "handle": "oxva-vprime-pod-kit-10",
+    "title": "OXVA VPrime Pod Kit",
+    "vendor": "Slugger",
+    "tags": [
+      "coils-pods",
+      "sale",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-9-1",
+        "title": "Standard",
+        "price": 5550,
+        "compareAtPrice": 7104,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-9-2",
+        "title": "0.6 Ohm",
+        "price": 5550,
+        "compareAtPrice": 7104,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-201575.jpg",
+      "/assets/prod-200412.webp"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1010",
+    "handle": "uwell-caliburn-a3s-coils-11",
+    "title": "Uwell Caliburn A3S Coils",
+    "vendor": "OXVA",
+    "tags": [
+      "disposable",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-10-1",
+        "title": "Standard",
+        "price": 6000,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-10-2",
+        "title": "0.6 Ohm",
+        "price": 6000,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-200412.webp",
+      "/assets/prod-passion.png"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1011",
+    "handle": "voopoo-pnp-x-mesh-coils-12",
+    "title": "Voopoo PnP X Mesh Coils",
+    "vendor": "Uwell",
+    "tags": [
+      "new-arrivals",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-11-1",
+        "title": "Standard",
+        "price": 6450,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-11-2",
+        "title": "0.6 Ohm",
+        "price": 6450,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-passion.png",
+      "/assets/prod-oxva-xlim.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1012",
+    "handle": "tokyo-iced-lychee-30ml-13",
+    "title": "Tokyo Iced Lychee 30ml",
+    "vendor": "Vaporesso",
+    "tags": [
+      "vaporizers",
+      "sale",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-12-1",
+        "title": "Standard",
+        "price": 6900,
+        "compareAtPrice": 8832,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-12-2",
+        "title": "0.6 Ohm",
+        "price": 6900,
+        "compareAtPrice": 8832,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-oxva-xlim.webp",
+      "/assets/prod-alfakher.jpg"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "5�30W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1013",
+    "handle": "slugger-ice-grape-nic-salt-14",
+    "title": "Slugger Ice Grape Nic Salt",
+    "vendor": "Voopoo",
+    "tags": [
+      "freebase",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-13-1",
+        "title": "3mg",
+        "price": 7350,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-13-2",
+        "title": "6mg",
+        "price": 7350,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-alfakher.jpg",
+      "/assets/prod-elfbar.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "60ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1014",
+    "handle": "oxva-passion-fruit-salt-15",
+    "title": "OXVA Passion Fruit Salt",
+    "vendor": "SMOK",
+    "tags": [
+      "nic-salt",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-14-1",
+        "title": "20mg",
+        "price": 7800,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "20mg"
+        ]
+      },
+      {
+        "id": "var-14-2",
+        "title": "35mg",
+        "price": 7800,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "35mg"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-elfbar.webp",
+      "/assets/prod-201575.jpg"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "30ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1015",
+    "handle": "vaporesso-luxe-x2-16",
+    "title": "Vaporesso Luxe X2",
+    "vendor": "Tokyo",
+    "tags": [
+      "coils-pods",
+      "sale",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-15-1",
+        "title": "Standard",
+        "price": 8250,
+        "compareAtPrice": 10560,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-15-2",
+        "title": "0.6 Ohm",
+        "price": 8250,
+        "compareAtPrice": 10560,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-201575.jpg",
+      "/assets/prod-200412.webp"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1016",
+    "handle": "oxva-xlim-pro-4-pod-kit-edition-2-17",
+    "title": "OXVA Xlim Pro 4 Pod Kit Edition 2",
+    "vendor": "VGOD",
+    "tags": [
+      "disposable",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-16-1",
+        "title": "Standard",
+        "price": 8700,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-16-2",
+        "title": "0.6 Ohm",
+        "price": 8700,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-200412.webp",
+      "/assets/prod-passion.png"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1017",
+    "handle": "uwell-caliburn-g5-pro-edition-2-18",
+    "title": "Uwell Caliburn G5 Pro Edition 2",
+    "vendor": "Al Fakher",
+    "tags": [
+      "new-arrivals",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-17-1",
+        "title": "Standard",
+        "price": 9150,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-17-2",
+        "title": "0.6 Ohm",
+        "price": 9150,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-passion.png",
+      "/assets/prod-oxva-xlim.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1018",
+    "handle": "vaporesso-xros-4-mini-edition-2-19",
+    "title": "Vaporesso XROS 4 Mini Edition 2",
+    "vendor": "Elf Bar",
+    "tags": [
+      "vaporizers",
+      "sale",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-18-1",
+        "title": "Standard",
+        "price": 9600,
+        "compareAtPrice": 12288,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-18-2",
+        "title": "0.6 Ohm",
+        "price": 9600,
+        "compareAtPrice": 12288,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-oxva-xlim.webp",
+      "/assets/prod-alfakher.jpg"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "5�30W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1019",
+    "handle": "voopoo-argus-g2-edition-2-20",
+    "title": "Voopoo Argus G2 Edition 2",
+    "vendor": "Slugger",
+    "tags": [
+      "freebase",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-19-1",
+        "title": "3mg",
+        "price": 10050,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-19-2",
+        "title": "6mg",
+        "price": 10050,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-alfakher.jpg",
+      "/assets/prod-elfbar.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "60ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1020",
+    "handle": "al-fakher-crown-bar-60k-edition-2-21",
+    "title": "Al Fakher Crown Bar 60K Edition 2",
+    "vendor": "OXVA",
+    "tags": [
+      "nic-salt",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-20-1",
+        "title": "20mg",
+        "price": 10500,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "20mg"
+        ]
+      },
+      {
+        "id": "var-20-2",
+        "title": "35mg",
+        "price": 10500,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "35mg"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-elfbar.webp",
+      "/assets/prod-201575.jpg"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "30ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1021",
+    "handle": "elf-bar-moonnight-40k-edition-2-22",
+    "title": "Elf Bar Moonnight 40K Edition 2",
+    "vendor": "Uwell",
+    "tags": [
+      "coils-pods",
+      "sale",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-21-1",
+        "title": "Standard",
+        "price": 10950,
+        "compareAtPrice": 14016,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-21-2",
+        "title": "0.6 Ohm",
+        "price": 10950,
+        "compareAtPrice": 14016,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-201575.jpg",
+      "/assets/prod-200412.webp"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1022",
+    "handle": "tokyo-super-cool-mango-edition-2-23",
+    "title": "Tokyo Super Cool Mango Edition 2",
+    "vendor": "Vaporesso",
+    "tags": [
+      "disposable",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-22-1",
+        "title": "Standard",
+        "price": 1900,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-22-2",
+        "title": "0.6 Ohm",
+        "price": 1900,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-200412.webp",
+      "/assets/prod-passion.png"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1023",
+    "handle": "vgod-cubano-silver-edition-2-24",
+    "title": "VGOD Cubano Silver Edition 2",
+    "vendor": "Voopoo",
+    "tags": [
+      "new-arrivals",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-23-1",
+        "title": "Standard",
+        "price": 2350,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-23-2",
+        "title": "0.6 Ohm",
+        "price": 2350,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-passion.png",
+      "/assets/prod-oxva-xlim.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1024",
+    "handle": "smok-nord-5-pod-kit-edition-2-25",
+    "title": "SMOK Nord 5 Pod Kit Edition 2",
+    "vendor": "SMOK",
+    "tags": [
+      "vaporizers",
+      "sale",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-24-1",
+        "title": "Standard",
+        "price": 2800,
+        "compareAtPrice": 3584,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-24-2",
+        "title": "0.6 Ohm",
+        "price": 2800,
+        "compareAtPrice": 3584,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-oxva-xlim.webp",
+      "/assets/prod-alfakher.jpg"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "5�30W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1025",
+    "handle": "oxva-vprime-pod-kit-edition-2-26",
+    "title": "OXVA VPrime Pod Kit Edition 2",
+    "vendor": "Tokyo",
+    "tags": [
+      "freebase",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-25-1",
+        "title": "3mg",
+        "price": 3250,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-25-2",
+        "title": "6mg",
+        "price": 3250,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-alfakher.jpg",
+      "/assets/prod-elfbar.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "60ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1026",
+    "handle": "uwell-caliburn-a3s-coils-edition-2-27",
+    "title": "Uwell Caliburn A3S Coils Edition 2",
+    "vendor": "VGOD",
+    "tags": [
+      "nic-salt",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-26-1",
+        "title": "20mg",
+        "price": 3700,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "20mg"
+        ]
+      },
+      {
+        "id": "var-26-2",
+        "title": "35mg",
+        "price": 3700,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "35mg"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-elfbar.webp",
+      "/assets/prod-201575.jpg"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "30ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1027",
+    "handle": "voopoo-pnp-x-mesh-coils-edition-2-28",
+    "title": "Voopoo PnP X Mesh Coils Edition 2",
+    "vendor": "Al Fakher",
+    "tags": [
+      "coils-pods",
+      "sale",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-27-1",
+        "title": "Standard",
+        "price": 4150,
+        "compareAtPrice": 5312,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-27-2",
+        "title": "0.6 Ohm",
+        "price": 4150,
+        "compareAtPrice": 5312,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-201575.jpg",
+      "/assets/prod-200412.webp"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1028",
+    "handle": "tokyo-iced-lychee-30ml-edition-2-29",
+    "title": "Tokyo Iced Lychee 30ml Edition 2",
+    "vendor": "Elf Bar",
+    "tags": [
+      "disposable",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-28-1",
+        "title": "Standard",
+        "price": 4600,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-28-2",
+        "title": "0.6 Ohm",
+        "price": 4600,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-200412.webp",
+      "/assets/prod-passion.png"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1029",
+    "handle": "slugger-ice-grape-nic-salt-edition-2-30",
+    "title": "Slugger Ice Grape Nic Salt Edition 2",
+    "vendor": "Slugger",
+    "tags": [
+      "new-arrivals",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-29-1",
+        "title": "Standard",
+        "price": 5050,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-29-2",
+        "title": "0.6 Ohm",
+        "price": 5050,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-passion.png",
+      "/assets/prod-oxva-xlim.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1030",
+    "handle": "oxva-passion-fruit-salt-edition-2-31",
+    "title": "OXVA Passion Fruit Salt Edition 2",
+    "vendor": "OXVA",
+    "tags": [
+      "vaporizers",
+      "sale",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-30-1",
+        "title": "Standard",
+        "price": 5500,
+        "compareAtPrice": 7040,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-30-2",
+        "title": "0.6 Ohm",
+        "price": 5500,
+        "compareAtPrice": 7040,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-oxva-xlim.webp",
+      "/assets/prod-alfakher.jpg"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "5�30W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1031",
+    "handle": "vaporesso-luxe-x2-edition-2-32",
+    "title": "Vaporesso Luxe X2 Edition 2",
+    "vendor": "Uwell",
+    "tags": [
+      "freebase",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-31-1",
+        "title": "3mg",
+        "price": 5950,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-31-2",
+        "title": "6mg",
+        "price": 5950,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-alfakher.jpg",
+      "/assets/prod-elfbar.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "60ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1032",
+    "handle": "oxva-xlim-pro-4-pod-kit-edition-3-33",
+    "title": "OXVA Xlim Pro 4 Pod Kit Edition 3",
+    "vendor": "Vaporesso",
+    "tags": [
+      "nic-salt",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-32-1",
+        "title": "20mg",
+        "price": 6400,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "20mg"
+        ]
+      },
+      {
+        "id": "var-32-2",
+        "title": "35mg",
+        "price": 6400,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "35mg"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-elfbar.webp",
+      "/assets/prod-201575.jpg"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "30ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1033",
+    "handle": "uwell-caliburn-g5-pro-edition-3-34",
+    "title": "Uwell Caliburn G5 Pro Edition 3",
+    "vendor": "Voopoo",
+    "tags": [
+      "coils-pods",
+      "sale",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-33-1",
+        "title": "Standard",
+        "price": 6850,
+        "compareAtPrice": 8768,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-33-2",
+        "title": "0.6 Ohm",
+        "price": 6850,
+        "compareAtPrice": 8768,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-201575.jpg",
+      "/assets/prod-200412.webp"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1034",
+    "handle": "vaporesso-xros-4-mini-edition-3-35",
+    "title": "Vaporesso XROS 4 Mini Edition 3",
+    "vendor": "SMOK",
+    "tags": [
+      "disposable",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-34-1",
+        "title": "Standard",
+        "price": 7300,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-34-2",
+        "title": "0.6 Ohm",
+        "price": 7300,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-200412.webp",
+      "/assets/prod-passion.png"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1035",
+    "handle": "voopoo-argus-g2-edition-3-36",
+    "title": "Voopoo Argus G2 Edition 3",
+    "vendor": "Tokyo",
+    "tags": [
+      "new-arrivals",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-35-1",
+        "title": "Standard",
+        "price": 7750,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-35-2",
+        "title": "0.6 Ohm",
+        "price": 7750,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-passion.png",
+      "/assets/prod-oxva-xlim.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1036",
+    "handle": "al-fakher-crown-bar-60k-edition-3-37",
+    "title": "Al Fakher Crown Bar 60K Edition 3",
+    "vendor": "VGOD",
+    "tags": [
+      "vaporizers",
+      "sale",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-36-1",
+        "title": "Standard",
+        "price": 8200,
+        "compareAtPrice": 10496,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-36-2",
+        "title": "0.6 Ohm",
+        "price": 8200,
+        "compareAtPrice": 10496,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-oxva-xlim.webp",
+      "/assets/prod-alfakher.jpg"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "5�30W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1037",
+    "handle": "elf-bar-moonnight-40k-edition-3-38",
+    "title": "Elf Bar Moonnight 40K Edition 3",
+    "vendor": "Al Fakher",
+    "tags": [
+      "freebase",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-37-1",
+        "title": "3mg",
+        "price": 8650,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-37-2",
+        "title": "6mg",
+        "price": 8650,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-alfakher.jpg",
+      "/assets/prod-elfbar.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "60ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1038",
+    "handle": "tokyo-super-cool-mango-edition-3-39",
+    "title": "Tokyo Super Cool Mango Edition 3",
+    "vendor": "Elf Bar",
+    "tags": [
+      "nic-salt",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-38-1",
+        "title": "20mg",
+        "price": 9100,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "20mg"
+        ]
+      },
+      {
+        "id": "var-38-2",
+        "title": "35mg",
+        "price": 9100,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "35mg"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-elfbar.webp",
+      "/assets/prod-201575.jpg"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "30ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1039",
+    "handle": "vgod-cubano-silver-edition-3-40",
+    "title": "VGOD Cubano Silver Edition 3",
+    "vendor": "Slugger",
+    "tags": [
+      "coils-pods",
+      "sale",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-39-1",
+        "title": "Standard",
+        "price": 9550,
+        "compareAtPrice": 12224,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-39-2",
+        "title": "0.6 Ohm",
+        "price": 9550,
+        "compareAtPrice": 12224,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-201575.jpg",
+      "/assets/prod-200412.webp"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1040",
+    "handle": "smok-nord-5-pod-kit-edition-3-41",
+    "title": "SMOK Nord 5 Pod Kit Edition 3",
+    "vendor": "OXVA",
+    "tags": [
+      "disposable",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-40-1",
+        "title": "Standard",
+        "price": 10000,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-40-2",
+        "title": "0.6 Ohm",
+        "price": 10000,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-200412.webp",
+      "/assets/prod-passion.png"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1041",
+    "handle": "oxva-vprime-pod-kit-edition-3-42",
+    "title": "OXVA VPrime Pod Kit Edition 3",
+    "vendor": "Uwell",
+    "tags": [
+      "new-arrivals",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-41-1",
+        "title": "Standard",
+        "price": 10450,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-41-2",
+        "title": "0.6 Ohm",
+        "price": 10450,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-passion.png",
+      "/assets/prod-oxva-xlim.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1042",
+    "handle": "uwell-caliburn-a3s-coils-edition-3-43",
+    "title": "Uwell Caliburn A3S Coils Edition 3",
+    "vendor": "Vaporesso",
+    "tags": [
+      "vaporizers",
+      "sale",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-42-1",
+        "title": "Standard",
+        "price": 10900,
+        "compareAtPrice": 13952,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-42-2",
+        "title": "0.6 Ohm",
+        "price": 10900,
+        "compareAtPrice": 13952,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-oxva-xlim.webp",
+      "/assets/prod-alfakher.jpg"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "5�30W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1043",
+    "handle": "voopoo-pnp-x-mesh-coils-edition-3-44",
+    "title": "Voopoo PnP X Mesh Coils Edition 3",
+    "vendor": "Voopoo",
+    "tags": [
+      "freebase",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-43-1",
+        "title": "3mg",
+        "price": 1850,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-43-2",
+        "title": "6mg",
+        "price": 1850,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-alfakher.jpg",
+      "/assets/prod-elfbar.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "60ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1044",
+    "handle": "tokyo-iced-lychee-30ml-edition-3-45",
+    "title": "Tokyo Iced Lychee 30ml Edition 3",
+    "vendor": "SMOK",
+    "tags": [
+      "nic-salt",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-44-1",
+        "title": "20mg",
+        "price": 2300,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "20mg"
+        ]
+      },
+      {
+        "id": "var-44-2",
+        "title": "35mg",
+        "price": 2300,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "35mg"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-elfbar.webp",
+      "/assets/prod-201575.jpg"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "30ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1045",
+    "handle": "slugger-ice-grape-nic-salt-edition-3-46",
+    "title": "Slugger Ice Grape Nic Salt Edition 3",
+    "vendor": "Tokyo",
+    "tags": [
+      "coils-pods",
+      "sale",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-45-1",
+        "title": "Standard",
+        "price": 2750,
+        "compareAtPrice": 3520,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-45-2",
+        "title": "0.6 Ohm",
+        "price": 2750,
+        "compareAtPrice": 3520,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-201575.jpg",
+      "/assets/prod-200412.webp"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1046",
+    "handle": "oxva-passion-fruit-salt-edition-3-47",
+    "title": "OXVA Passion Fruit Salt Edition 3",
+    "vendor": "VGOD",
+    "tags": [
+      "disposable",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-46-1",
+        "title": "Standard",
+        "price": 3200,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-46-2",
+        "title": "0.6 Ohm",
+        "price": 3200,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-200412.webp",
+      "/assets/prod-passion.png"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1047",
+    "handle": "vaporesso-luxe-x2-edition-3-48",
+    "title": "Vaporesso Luxe X2 Edition 3",
+    "vendor": "Al Fakher",
+    "tags": [
+      "new-arrivals",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-47-1",
+        "title": "Standard",
+        "price": 3650,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-47-2",
+        "title": "0.6 Ohm",
+        "price": 3650,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-passion.png",
+      "/assets/prod-oxva-xlim.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1048",
+    "handle": "oxva-xlim-pro-4-pod-kit-edition-4-49",
+    "title": "OXVA Xlim Pro 4 Pod Kit Edition 4",
+    "vendor": "Elf Bar",
+    "tags": [
+      "vaporizers",
+      "sale",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-48-1",
+        "title": "Standard",
+        "price": 4100,
+        "compareAtPrice": 5248,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-48-2",
+        "title": "0.6 Ohm",
+        "price": 4100,
+        "compareAtPrice": 5248,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-oxva-xlim.webp",
+      "/assets/prod-alfakher.jpg"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "5�30W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1049",
+    "handle": "uwell-caliburn-g5-pro-edition-4-50",
+    "title": "Uwell Caliburn G5 Pro Edition 4",
+    "vendor": "Slugger",
+    "tags": [
+      "freebase",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-49-1",
+        "title": "3mg",
+        "price": 4550,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-49-2",
+        "title": "6mg",
+        "price": 4550,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-alfakher.jpg",
+      "/assets/prod-elfbar.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "60ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1050",
+    "handle": "vaporesso-xros-4-mini-edition-4-51",
+    "title": "Vaporesso XROS 4 Mini Edition 4",
+    "vendor": "OXVA",
+    "tags": [
+      "nic-salt",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-50-1",
+        "title": "20mg",
+        "price": 5000,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "20mg"
+        ]
+      },
+      {
+        "id": "var-50-2",
+        "title": "35mg",
+        "price": 5000,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "35mg"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-elfbar.webp",
+      "/assets/prod-201575.jpg"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "30ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1051",
+    "handle": "voopoo-argus-g2-edition-4-52",
+    "title": "Voopoo Argus G2 Edition 4",
+    "vendor": "Uwell",
+    "tags": [
+      "coils-pods",
+      "sale",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-51-1",
+        "title": "Standard",
+        "price": 5450,
+        "compareAtPrice": 6976,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-51-2",
+        "title": "0.6 Ohm",
+        "price": 5450,
+        "compareAtPrice": 6976,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-201575.jpg",
+      "/assets/prod-200412.webp"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1052",
+    "handle": "al-fakher-crown-bar-60k-edition-4-53",
+    "title": "Al Fakher Crown Bar 60K Edition 4",
+    "vendor": "Vaporesso",
+    "tags": [
+      "disposable",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-52-1",
+        "title": "Standard",
+        "price": 5900,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-52-2",
+        "title": "0.6 Ohm",
+        "price": 5900,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-200412.webp",
+      "/assets/prod-passion.png"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1053",
+    "handle": "elf-bar-moonnight-40k-edition-4-54",
+    "title": "Elf Bar Moonnight 40K Edition 4",
+    "vendor": "Voopoo",
+    "tags": [
+      "new-arrivals",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-53-1",
+        "title": "Standard",
+        "price": 6350,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-53-2",
+        "title": "0.6 Ohm",
+        "price": 6350,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-passion.png",
+      "/assets/prod-oxva-xlim.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1054",
+    "handle": "tokyo-super-cool-mango-edition-4-55",
+    "title": "Tokyo Super Cool Mango Edition 4",
+    "vendor": "SMOK",
+    "tags": [
+      "vaporizers",
+      "sale",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-54-1",
+        "title": "Standard",
+        "price": 6800,
+        "compareAtPrice": 8704,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-54-2",
+        "title": "0.6 Ohm",
+        "price": 6800,
+        "compareAtPrice": 8704,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-oxva-xlim.webp",
+      "/assets/prod-alfakher.jpg"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "5�30W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1055",
+    "handle": "vgod-cubano-silver-edition-4-56",
+    "title": "VGOD Cubano Silver Edition 4",
+    "vendor": "Tokyo",
+    "tags": [
+      "freebase",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-55-1",
+        "title": "3mg",
+        "price": 7250,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-55-2",
+        "title": "6mg",
+        "price": 7250,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-alfakher.jpg",
+      "/assets/prod-elfbar.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "60ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1056",
+    "handle": "smok-nord-5-pod-kit-edition-4-57",
+    "title": "SMOK Nord 5 Pod Kit Edition 4",
+    "vendor": "VGOD",
+    "tags": [
+      "nic-salt",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-56-1",
+        "title": "20mg",
+        "price": 7700,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "20mg"
+        ]
+      },
+      {
+        "id": "var-56-2",
+        "title": "35mg",
+        "price": 7700,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "35mg"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-elfbar.webp",
+      "/assets/prod-201575.jpg"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "30ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1057",
+    "handle": "oxva-vprime-pod-kit-edition-4-58",
+    "title": "OXVA VPrime Pod Kit Edition 4",
+    "vendor": "Al Fakher",
+    "tags": [
+      "coils-pods",
+      "sale",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-57-1",
+        "title": "Standard",
+        "price": 8150,
+        "compareAtPrice": 10432,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-57-2",
+        "title": "0.6 Ohm",
+        "price": 8150,
+        "compareAtPrice": 10432,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-201575.jpg",
+      "/assets/prod-200412.webp"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1058",
+    "handle": "uwell-caliburn-a3s-coils-edition-4-59",
+    "title": "Uwell Caliburn A3S Coils Edition 4",
+    "vendor": "Elf Bar",
+    "tags": [
+      "disposable",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-58-1",
+        "title": "Standard",
+        "price": 8600,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-58-2",
+        "title": "0.6 Ohm",
+        "price": 8600,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-200412.webp",
+      "/assets/prod-passion.png"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1059",
+    "handle": "voopoo-pnp-x-mesh-coils-edition-4-60",
+    "title": "Voopoo PnP X Mesh Coils Edition 4",
+    "vendor": "Slugger",
+    "tags": [
+      "new-arrivals",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-59-1",
+        "title": "Standard",
+        "price": 9050,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-59-2",
+        "title": "0.6 Ohm",
+        "price": 9050,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-passion.png",
+      "/assets/prod-oxva-xlim.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1060",
+    "handle": "tokyo-iced-lychee-30ml-edition-4-61",
+    "title": "Tokyo Iced Lychee 30ml Edition 4",
+    "vendor": "OXVA",
+    "tags": [
+      "vaporizers",
+      "sale",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-60-1",
+        "title": "Standard",
+        "price": 9500,
+        "compareAtPrice": 12160,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-60-2",
+        "title": "0.6 Ohm",
+        "price": 9500,
+        "compareAtPrice": 12160,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-oxva-xlim.webp",
+      "/assets/prod-alfakher.jpg"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "5�30W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1061",
+    "handle": "slugger-ice-grape-nic-salt-edition-4-62",
+    "title": "Slugger Ice Grape Nic Salt Edition 4",
+    "vendor": "Uwell",
+    "tags": [
+      "freebase",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-61-1",
+        "title": "3mg",
+        "price": 9950,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-61-2",
+        "title": "6mg",
+        "price": 9950,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-alfakher.jpg",
+      "/assets/prod-elfbar.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "60ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1062",
+    "handle": "oxva-passion-fruit-salt-edition-4-63",
+    "title": "OXVA Passion Fruit Salt Edition 4",
+    "vendor": "Vaporesso",
+    "tags": [
+      "nic-salt",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-62-1",
+        "title": "20mg",
+        "price": 10400,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "20mg"
+        ]
+      },
+      {
+        "id": "var-62-2",
+        "title": "35mg",
+        "price": 10400,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "35mg"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-elfbar.webp",
+      "/assets/prod-201575.jpg"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "30ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1063",
+    "handle": "vaporesso-luxe-x2-edition-4-64",
+    "title": "Vaporesso Luxe X2 Edition 4",
+    "vendor": "Voopoo",
+    "tags": [
+      "coils-pods",
+      "sale",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-63-1",
+        "title": "Standard",
+        "price": 10850,
+        "compareAtPrice": 13888,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-63-2",
+        "title": "0.6 Ohm",
+        "price": 10850,
+        "compareAtPrice": 13888,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-201575.jpg",
+      "/assets/prod-200412.webp"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1064",
+    "handle": "oxva-xlim-pro-4-pod-kit-edition-5-65",
+    "title": "OXVA Xlim Pro 4 Pod Kit Edition 5",
+    "vendor": "SMOK",
+    "tags": [
+      "disposable",
+      "regular",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-64-1",
+        "title": "Standard",
+        "price": 1800,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-64-2",
+        "title": "0.6 Ohm",
+        "price": 1800,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-200412.webp",
+      "/assets/prod-passion.png"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1065",
+    "handle": "uwell-caliburn-g5-pro-edition-5-66",
+    "title": "Uwell Caliburn G5 Pro Edition 5",
+    "vendor": "Tokyo",
+    "tags": [
+      "new-arrivals",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-65-1",
+        "title": "Standard",
+        "price": 2250,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-65-2",
+        "title": "0.6 Ohm",
+        "price": 2250,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-passion.png",
+      "/assets/prod-oxva-xlim.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1066",
+    "handle": "vaporesso-xros-4-mini-edition-5-67",
+    "title": "Vaporesso XROS 4 Mini Edition 5",
+    "vendor": "VGOD",
+    "tags": [
+      "vaporizers",
+      "sale",
+      "trending"
+    ],
+    "variants": [
+      {
+        "id": "var-66-1",
+        "title": "Standard",
+        "price": 2700,
+        "compareAtPrice": 3456,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-66-2",
+        "title": "0.6 Ohm",
+        "price": 2700,
+        "compareAtPrice": 3456,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-oxva-xlim.webp",
+      "/assets/prod-alfakher.jpg"
+    ],
+    "metafields": {
+      "ohms": "0.6O / 0.8O",
+      "wattage": "5�30W",
+      "capacity": "2.0ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  },
+  {
+    "id": "gid://shopify/Product/1067",
+    "handle": "voopoo-argus-g2-edition-5-68",
+    "title": "Voopoo Argus G2 Edition 5",
+    "vendor": "Al Fakher",
+    "tags": [
+      "freebase",
+      "regular",
+      "featured"
+    ],
+    "variants": [
+      {
+        "id": "var-67-1",
+        "title": "3mg",
+        "price": 3150,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "Standard"
+        ]
+      },
+      {
+        "id": "var-67-2",
+        "title": "6mg",
+        "price": 3150,
+        "compareAtPrice": null,
+        "available": true,
+        "optionValues": [
+          "0.6 Ohm"
+        ]
+      }
+    ],
+    "images": [
+      "/assets/prod-alfakher.jpg",
+      "/assets/prod-elfbar.webp"
+    ],
+    "metafields": {
+      "ohms": "N/A",
+      "wattage": "12�18W",
+      "capacity": "60ml",
+      "coilMaterial": "Kanthal A1 Mesh"
+    }
+  }
+]

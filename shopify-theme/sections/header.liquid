@@ -1,0 +1,49 @@
+<!-- Utility Bar -->
+<div style="background:var(--ink);color:var(--paper);border-bottom:1px solid rgba(255,255,255,0.08);font-size:11px;text-transform:uppercase;letter-spacing:0.14em;padding:8px 24px;text-align:center;">
+  Same-day Karachi delivery &nbsp;&middot;&nbsp; Delivery across Pakistan &nbsp;&middot;&nbsp; COD &amp; bank transfer
+</div>
+
+<!-- Sticky Header -->
+<header style="position:sticky;top:0;z-index:40;background:var(--ink);color:var(--paper);border-bottom:1px solid rgba(255,255,255,0.08);">
+  <div class="ejh-container" style="height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px;">
+    <a href="{{ routes.root_url }}" style="display:inline-flex;align-items:center;flex-shrink:0;">
+      <img
+        src="https://e-juicehub.com/cdn/shop/files/E_Juice_Hub_Vape_Shop_Logo_copy.png?v=1794565051&width=640"
+        alt="E-Juice Hub"
+        width="130"
+        height="36"
+        style="width:130px;height:auto;display:block;"
+      >
+    </a>
+
+    <nav aria-label="Primary" style="display:flex;align-items:center;gap:24px;overflow-x:auto;">
+      <a href="/collections/sale" style="color:var(--red);font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;">Sale</a>
+      <a href="/collections/vaporizers" style="color:var(--paper);font-size:14px;text-decoration:none;white-space:nowrap;">Vaporizers</a>
+      <a href="/collections/freebase" style="color:var(--paper);font-size:14px;text-decoration:none;white-space:nowrap;">Freebase</a>
+      <a href="/collections/nic-salt" style="color:var(--paper);font-size:14px;text-decoration:none;white-space:nowrap;">Nic Salt</a>
+      <a href="/collections/coils-pods" style="color:var(--paper);font-size:14px;text-decoration:none;white-space:nowrap;">Coils &amp; Pods</a>
+      <a href="/collections/disposable" style="color:var(--paper);font-size:14px;text-decoration:none;white-space:nowrap;">Disposable</a>
+      <a href="/collections/new-arrivals" style="color:var(--paper);font-size:14px;text-decoration:none;white-space:nowrap;">New Arrivals</a>
+    </nav>
+
+    <div style="display:flex;align-items:center;gap:12px;">
+      <a href="{{ routes.search_url }}" aria-label="Search" style="min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;color:var(--paper);">
+        {% render 'icon', name: 'search' %}
+      </a>
+      <a href="{{ routes.account_url }}" aria-label="Account" style="min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;color:var(--paper);">
+        {% render 'icon', name: 'user' %}
+      </a>
+      <a href="{{ routes.cart_url }}" aria-label="Cart" style="min-width:44px;min-height:44px;display:inline-flex;align-items:center;gap:6px;color:var(--paper);text-decoration:none;">
+        {% render 'icon', name: 'bag' %}
+        <span id="ejh-cart-count" class="ejh-tabular" style="background:var(--red);color:#FBFAF8;font-size:11px;font-weight:700;padding:2px 6px;border-radius:4px;">{{ cart.item_count }}</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": []
+}
+{% endschema %}

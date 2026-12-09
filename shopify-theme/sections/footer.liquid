@@ -1,0 +1,49 @@
+<footer style="background:var(--ink);color:var(--paper);padding:64px 0 32px;border-top:1px solid rgba(255,255,255,0.08);">
+  <div class="ejh-container">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,0.1);">
+      <div>
+        <img
+          src="https://e-juicehub.com/cdn/shop/files/E_Juice_Hub_Vape_Shop_Logo_copy.png?v=1794565051&width=640"
+          alt="E-Juice Hub"
+          width="140"
+          height="39"
+          loading="lazy"
+          style="width:140px;height:auto;margin-bottom:16px;"
+        >
+        <p style="margin:0;font-size:14px;color:#A8A29E;">
+          100% original hardware &amp; e-liquids in Karachi since 2016.<br>
+          WhatsApp: {{ settings.whatsapp_number | default: '+92 333 2221244' }}
+        </p>
+      </div>
+      <div>
+        <h3 style="font-size:12px;text-transform:uppercase;letter-spacing:0.14em;margin:0 0 14px;color:#A8A29E;">Shop</h3>
+        <ul style="list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:14px;">
+          <li><a href="/collections/sale" style="color:var(--paper);text-decoration:none;">Sale</a></li>
+          <li><a href="/collections/vaporizers" style="color:var(--paper);text-decoration:none;">Vaporizers</a></li>
+          <li><a href="/collections/freebase" style="color:var(--paper);text-decoration:none;">Freebase</a></li>
+          <li><a href="/collections/nic-salt" style="color:var(--paper);text-decoration:none;">Nic Salt</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="font-size:12px;text-transform:uppercase;letter-spacing:0.14em;margin:0 0 14px;color:#A8A29E;">Support</h3>
+        <ul style="list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:14px;">
+          <li><a href="/collections/coils-pods" style="color:var(--paper);text-decoration:none;">Coils &amp; Pods</a></li>
+          <li><a href="/collections/disposable" style="color:var(--paper);text-decoration:none;">Disposable</a></li>
+          <li><a href="/collections/new-arrivals" style="color:var(--paper);text-decoration:none;">New Arrivals</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:12px;color:#A8A29E;">
+      <p style="margin:0;">Nicotine is addictive. For adults 18+ only.</p>
+      <p style="margin:0;">&copy; {{ 'now' | date: '%Y' }} E-Juice Hub. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Footer",
+  "settings": []
+}
+{% endschema %}

@@ -1,0 +1,28 @@
+<section style="padding:48px 0 80px;">
+  <div class="ejh-container">
+    <div style="border-bottom:1px solid var(--hairline);padding-bottom:24px;margin-bottom:32px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;">
+      <div>
+        <h1 class="ejh-heading" style="font-size:clamp(36px,4vw,56px);">{{ collection.title }}</h1>
+        <p style="margin:8px 0 0;font-size:14px;color:var(--muted);">{{ collection.products_count }} products</p>
+      </div>
+      <select aria-label="Sort products" onchange="window.location.search='?sort_by='+this.value" style="min-height:44px;padding:0 12px;border:1px solid var(--hairline);border-radius:var(--radius-input);background:var(--paper);">
+        {%- for option in collection.sort_options -%}
+          <option value="{{ option.value }}" {% if option.value == collection.sort_by %}selected{% endif %}>{{ option.name }}</option>
+        {%- endfor -%}
+      </select>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:16px;">
+      {%- for product in collection.products -%}
+        {% render 'product-card', product: product %}
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Main Collection",
+  "settings": []
+}
+{% endschema %}

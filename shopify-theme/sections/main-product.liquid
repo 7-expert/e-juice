@@ -1,0 +1,73 @@
+<section style="padding:48px 0 96px;">
+  <div class="ejh-container" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px;">
+    <!-- Gallery -->
+    <div>
+      <div style="aspect-ratio:1/1;background:var(--bone);border:1px solid var(--hairline);border-radius:var(--radius-card);overflow:hidden;margin-bottom:12px;">
+        <img
+          id="ejh-main-img"
+          src="{{ product.featured_image | image_url: width: 1000 }}"
+          alt="{{ product.title | escape }}"
+          width="1000"
+          height="1000"
+          style="width:100%;height:100%;object-fit:cover;display:block;"
+        >
+      </div>
+      <div style="display:flex;gap:10px;overflow-x:auto;">
+        {%- for image in product.images -%}
+          <button type="button" onclick="document.getElementById('ejh-main-img').src='{{ image | image_url: width: 1000 }}'" style="width:72px;height:72px;padding:0;border:1px solid var(--hairline);border-radius:6px;overflow:hidden;background:var(--bone);cursor:pointer;flex-shrink:0;">
+            <img src="{{ image | image_url: width: 200 }}" alt="" width="72" height="72" style="width:100%;height:100%;object-fit:cover;display:block;">
+          </button>
+        {%- endfor -%}
+      </div>
+    </div>
+
+    <!-- Details -->
+    <div>
+      <p style="margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:0.14em;color:var(--muted);">{{ product.vendor }}</p>
+      <h1 class="ejh-heading" style="font-size:clamp(32px,3.5vw,48px);margin-bottom:12px;">{{ product.title }}</h1>
+      <p class="ejh-tabular" style="font-size:24px;font-weight:700;color:var(--red);margin:0 0 20px;">
+        Rs. {{ product.price | money_without_currency | remove: '.00' }}
+      </p>
+
+      {% form 'product', product %}
+        <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+        {%- unless product.has_only_default_variant -%}
+          <div style="margin-bottom:20px;">
+            <label style="display:block;font-size:12px;text-transform:uppercase;letter-spacing:0.12em;color:var(--muted);margin-bottom:8px;">Select Option / Strength</label>
+            <select name="id" style="width:100%;min-height:44px;padding:0 12px;border:1px solid var(--hairline);border-radius:var(--radius-input);background:var(--paper);">
+              {%- for variant in product.variants -%}
+                <option value="{{ variant.id }}">{{ variant.title }} &mdash; Rs. {{ variant.price | money_without_currency | remove: '.00' }}</option>
+              {%- endfor -%}
+            </select>
+          </div>
+        {%- endunless -%}
+
+        <button type="submit" class="ejh-btn ejh-btn-red" style="width:100%;margin-bottom:24px;">
+          Add to Cart
+        </button>
+      {% endform %}
+
+      <!-- Spec Table -->
+      <div style="border-top:1px solid var(--hairline);padding-top:20px;">
+        <h2 style="font-size:12px;text-transform:uppercase;letter-spacing:0.14em;color:var(--muted);margin:0 0 12px;">Specifications</h2>
+        <dl class="ejh-tabular" style="margin:0;display:grid;gap:8px;font-size:14px;">
+          <div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--hairline);">
+            <dt style="color:var(--muted);">Authenticity</dt>
+            <dd style="margin:0;font-weight:600;">100% Original Scratch Code</dd>
+          </div>
+          <div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--hairline);">
+            <dt style="color:var(--muted);">Delivery</dt>
+            <dd style="margin:0;font-weight:600;">Same-day Karachi / 2-3 Days Nationwide</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Main Product",
+  "settings": []
+}
+{% endschema %}

@@ -1,0 +1,21 @@
+<section style="padding:64px 0;border-bottom:1px solid var(--hairline);">
+  <div class="ejh-container">
+    <h2 class="ejh-heading" style="font-size:clamp(32px,3.5vw,48px);margin-bottom:28px;">Shop by price</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;">
+      {%- assign tiers = "Under Rs. 2,000,Rs. 2,000 – 4,000,Rs. 4,000 – 8,000,Over Rs. 8,000" | split: "," -%}
+      {%- for tier in tiers -%}
+        <a href="/collections/all" class="ejh-card ejh-tabular" style="padding:24px;text-decoration:none;color:var(--text);display:flex;align-items:center;justify-content:space-between;font-weight:700;">
+          <span>{{ tier }}</span>
+          {% render 'icon', name: 'arrow' %}
+        </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Shop By Price",
+  "settings": []
+}
+{% endschema %}

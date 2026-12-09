@@ -1,0 +1,38 @@
+<section style="padding:64px 0;border-bottom:1px solid var(--hairline);">
+  <div class="ejh-container">
+    <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:32px;">
+      <div>
+        <div style="display:flex;align-items:center;gap:6px;margin-bottom:8px;">
+          {%- for i in (1..5) -%}{% render 'icon', name: 'star' %}{%- endfor -%}
+          <span class="ejh-tabular" style="font-weight:700;font-size:14px;margin-left:6px;">
+            {{ settings.review_score | default: '4.9/5' }} &middot; {{ settings.review_count | default: '183' }} Google reviews
+          </span>
+        </div>
+        <h2 class="ejh-heading" style="font-size:clamp(32px,3.5vw,48px);">Verified Karachi vapers</h2>
+      </div>
+      <a href="#reviews" style="font-size:14px;font-weight:600;color:var(--red);text-decoration:underline;">Show all 183 reviews</a>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;">
+      <blockquote class="ejh-card" style="margin:0;padding:24px;">
+        <p style="margin:0 0 16px;font-size:15px;">“Same-day delivery to DHA Phase 6 in under 2 hours. Scratch code verified 100% original.”</p>
+        <footer style="font-size:13px;color:var(--muted);font-weight:600;">Saad K. &mdash; Karachi</footer>
+      </blockquote>
+      <blockquote class="ejh-card" style="margin:0;padding:24px;">
+        <p style="margin:0 0 16px;font-size:15px;">“Best nic salt selection in town. No fakes, no guesswork, and staff actually knows coil ohms.”</p>
+        <footer style="font-size:13px;color:var(--muted);font-weight:600;">Hamza A. &mdash; Clifton</footer>
+      </blockquote>
+      <blockquote class="ejh-card" style="margin:0;padding:24px;">
+        <p style="margin:0 0 16px;font-size:15px;">“Ordered via WhatsApp COD, arrived sealed with fresh coils. My go-to shop since 2019.”</p>
+        <footer style="font-size:13px;color:var(--muted);font-weight:600;">Zainab M. &mdash; Gulshan</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Reviews",
+  "settings": []
+}
+{% endschema %}

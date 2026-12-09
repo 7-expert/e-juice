@@ -1,0 +1,32 @@
+<section style="padding:64px 0;border-bottom:1px solid var(--hairline);">
+  <div class="ejh-container">
+    <h2 class="ejh-heading ejh-reveal" style="font-size:clamp(32px,3.5vw,48px);margin-bottom:32px;">Shop by category</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;">
+      {%- for i in (1..6) -%}
+        <a href="/collections/all" class="ejh-card ejh-reveal" data-delay="{{ forloop.index0 | times: 50 }}" style="text-decoration:none;color:var(--text);overflow:hidden;display:block;">
+          <div style="aspect-ratio:4/3;background:var(--bone);border-bottom:1px solid var(--hairline);overflow:hidden;">
+            <img
+              src="https://e-juicehub.com/cdn/shop/files/Sections_{{ i }}_jpg.jpg?width=720"
+              alt="Category {{ i }}"
+              loading="lazy"
+              width="720"
+              height="540"
+              style="width:100%;height:100%;object-fit:cover;display:block;"
+            >
+          </div>
+          <div style="padding:16px;display:flex;align-items:center;justify-content:space-between;">
+            <span style="font-weight:700;font-size:16px;">Collection 0{{ i }}</span>
+            {% render 'icon', name: 'arrow' %}
+          </div>
+        </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Category Grid",
+  "settings": []
+}
+{% endschema %}

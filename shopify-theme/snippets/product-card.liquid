@@ -1,0 +1,61 @@
+{%- assign on_sale = false -%}
+{%- if product.compare_at_price > product.price -%}
+  {%- assign on_sale = true -%}
+  {%- assign discount = product.compare_at_price | minus: product.price | times: 100 | divided_by: product.compare_at_price -%}
+{%- endif -%}
+
+<article class="ejh-card" style="position:relative;overflow:hidden;display:flex;flex-direction:column;">
+  <a href="{{ product.url }}" style="position:relative;aspect-ratio:1/1;background:var(--bone);display:block;overflow:hidden;">
+    {%- if product.featured_image -%}
+      <img
+        src="{{ product.featured_image | image_url: width: 720 }}"
+        srcset="{{ product.featured_image | image_url: width: 360 }} 360w, {{ product.featured_image | image_url: width: 720 }} 720w"
+        sizes="(max-width: 768px) 50vw, 25vw"
+        alt="{{ product.featured_image.alt | default: product.title | escape }}"
+        loading="lazy"
+        width="720"
+        height="720"
+        style="width:100%;height:100%;object-fit:cover;display:block;"
+      >
+    {%- endif -%}
+    {%- if on_sale -%}
+      <span style="position:absolute;top:10px;left:10px;background:var(--red);color:#FBFAF8;font-size:11px;font-weight:700;padding:3px 8px;border-radius:4px;" class="ejh-tabular">
+        &minus;{{ discount }}%
+      </span>
+    {%- endif -%}
+  </a>
+
+  <div style="padding:14px;display:flex;flex-direction:column;gap:6px;flex:1;justify-content:space-between;">
+    <div>
+      <p style="margin:0;font-size:11px;text-transform:uppercase;letter-spacing:0.12em;color:var(--muted);">
+        {{ product.vendor }}
+      </p>
+      <a href="{{ product.url }}" style="display:block;margin-top:4px;font-size:15px;font-weight:600;color:var(--text);text-decoration:none;line-height:1.35;">
+        {{ product.title }}
+      </a>
+    </div>
+
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:8px;border-top:1px solid var(--hairline);">
+      <div class="ejh-tabular" style="display:flex;align-items:baseline;gap:8px;">
+        <span style="font-size:15px;font-weight:700;color:var(--red);">
+          Rs. {{ product.price | money_without_currency | remove: '.00' }}
+        </span>
+        {%- if on_sale -%}
+          <s style="font-size:12px;color:var(--muted);">
+            Rs. {{ product.compare_at_price | money_without_currency | remove: '.00' }}
+          </s>
+        {%- endif -%}
+      </div>
+      <button
+        type="button"
+        data-quick-add
+        data-variant-id="{{ product.selected_or_first_available_variant.id }}"
+        data-product-title="{{ product.title | escape }}"
+        class="ejh-btn ejh-btn-outline"
+        style="min-height:36px;padding:0 12px;font-size:12px;"
+      >
+        + Add
+      </button>
+    </div>
+  </div>
+</article>
