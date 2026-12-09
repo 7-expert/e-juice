@@ -38,15 +38,17 @@ export const HomePage: React.FC = () => {
 
   return (
     <main>
-      {/* 1. HERO BANNER (auto-rotates every 3s, no black shadow) */}
-      <section className="relative min-h-[540px] lg:min-h-[620px] flex items-center overflow-hidden bg-ink text-paper border-b border-hairline">
-        <img
-          src={ASSETS.banners[bannerIdx]}
-          alt="E-Juice Hub Hero Banner"
-          className="absolute inset-0 w-full h-full object-cover transition-opacity duration-500"
-        />
-        <div className="relative z-10 max-w-site w-full mx-auto px-4 sm:px-6 py-10 lg:py-20">
-          <div className="max-w-lg p-6 sm:p-8 bg-[#FBFAF8]/95 border border-[#E3DFD8] rounded-card">
+      {/* 1. HERO BANNER (stacked on mobile, overlay card on desktop) */}
+      <section className="relative lg:min-h-[600px] flex flex-col lg:flex-row lg:items-center overflow-hidden bg-[#FBFAF8] border-b border-hairline">
+        <div className="relative w-full aspect-[16/10] lg:aspect-auto lg:absolute lg:inset-0">
+          <img
+            src={ASSETS.banners[bannerIdx]}
+            alt="E-Juice Hub Hero Banner"
+            className="w-full h-full object-cover transition-opacity duration-500"
+          />
+        </div>
+        <div className="relative z-10 max-w-site w-full mx-auto px-4 sm:px-6 py-8 lg:py-20">
+          <div className="max-w-lg lg:p-8 lg:bg-[#FBFAF8]/95 lg:border lg:border-[#E3DFD8] lg:rounded-card">
             <p className="text-[11px] uppercase tracking-[0.16em] text-[#6B6B72] font-semibold mb-2">
               {settings.hero.eyebrow}
             </p>
