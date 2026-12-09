@@ -46,7 +46,7 @@ export const HomePage: React.FC = () => {
           className="absolute inset-0 w-full h-full object-cover transition-opacity duration-500"
         />
         <div className="relative z-10 max-w-site w-full mx-auto px-4 sm:px-6 py-10 lg:py-20">
-          <div className="max-w-lg p-6 sm:p-8 bg-[#FBFAF8]/92 border border-[#E3DFD8] rounded-card">
+          <div className="max-w-lg p-6 sm:p-8 bg-[#FBFAF8]/95 border border-[#E3DFD8] rounded-card">
             <p className="text-[11px] uppercase tracking-[0.16em] text-[#6B6B72] font-semibold mb-2">
               {settings.hero.eyebrow}
             </p>
